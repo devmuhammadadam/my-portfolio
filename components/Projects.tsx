@@ -53,10 +53,10 @@ const projects: Project[] = [
       ar: "تَناغُم",
     },
     description: {
-      en: "A SaaS project and team management platform for small software teams. It is being developed to bring workspaces, projects, task management, Kanban boards, and team collaboration together in one organized platform.",
-      ar: "منصة SaaS لإدارة المشاريع وفرق العمل الصغيرة، يجري تطويرها لتجمع مساحات العمل والمشاريع وإدارة المهام ولوحات Kanban والتعاون بين أعضاء الفريق داخل منصة واحدة منظمة.",
+      en: "A full-stack project and task management platform designed for teams. It brings project organization, team collaboration, Kanban task boards, task assignments, comments, and real-time notifications together in one place, with Arabic and English support.",
+      ar: "منصة متكاملة لإدارة المشاريع والمهام، مصممة لفرق العمل. تجمع بين تنظيم المشاريع، والتعاون بين أعضاء الفريق، ولوحات المهام بنظام Kanban، وإسناد المهام، والتعليقات، والإشعارات الفورية، مع دعم اللغتين العربية والإنجليزية.",
     },
-    status: "in-progress",
+    status: "completed",
     technologies: [
       "Next.js",
       "React",
@@ -64,8 +64,11 @@ const projects: Project[] = [
       "Tailwind CSS",
       "Supabase",
       "PostgreSQL",
+      "Zod",
     ],
     image: "/images/projects/tanaghum.jpeg",
+    liveDemo: "https://tanaghum-cloud.vercel.app/",
+    githubUrl: "https://github.com/devmuhammadadam/tanaghum",
   },
   {
     id: "ecommerce",
